@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.1](https://github.com/ternbusty/kontainer-runtime/compare/v0.7.0...v0.7.1) (2026-12-07)
+
+
+### Documentation
+
+* update Kotlin badge to 2.5 ([#153](https://github.com/ternbusty/kontainer-runtime/issues/153)) ([0ac2eee](https://github.com/ternbusty/kontainer-runtime/commit/0ac2eeeb2a682b5dd6441e13c3015981cf7a1958))
+
 ## [0.7.0](https://github.com/ternbusty/kontainer-runtime/compare/v0.6.1...v0.7.0) (2026-10-26)
 
 
