@@ -5,7 +5,7 @@ kotlinxSerialization = "1.13.0"
 clikt = "5.2.1"
 kotest = "6.2.7"
 ksp = "2.3.15"
-ktlint = "14.2.0"
+ktlint = "15.0.1"
 
 [libraries]
 kotlinxCoroutinesCore = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
