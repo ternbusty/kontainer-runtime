@@ -3,7 +3,7 @@ kotlin = "2.5.0"
 kotlinxCoroutines = "1.11.0"
 kotlinxSerialization = "1.13.0"
 clikt = "5.2.1"
-kotest = "6.2.7"
+kotest = "6.3.0"
 ksp = "2.3.16"
 ktlint = "15.0.1"
 
